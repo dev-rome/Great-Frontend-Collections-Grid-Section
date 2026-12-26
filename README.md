@@ -68,6 +68,10 @@ cd Great-Frontend-Collections-Grid-Section
 
 Open `index.html` in your browser or use a local development server such as the VS Code Live Server extension.
 
+## Live Demo
+
+[View Live Site](https://gf-collection-grid-section.netlify.app/)
+
 ## Repository
 
 [View Source Code](https://github.com/dev-rome/Great-Frontend-Collections-Grid-Section)
