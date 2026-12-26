@@ -14,11 +14,50 @@
     <link rel="icon" href="img/favicon.ico" sizes="any" />
   </head>
   <body>
-    <main class="page">
-      <section class="collections" aria-labelledby="collections-heading">
-        <h2 id="collections-heading">Our Collections</h2>
-        <!-- Collections grid goes here -->
-      </section>
+    <main>
+      <div class="page">
+        <section class="collections" aria-labelledby="collections__heading">
+          <h2 id="collections__heading" class="collections__heading">Our Collections</h2>
+          <ul class="collections__grid" role="list">
+            <li class="collections__item collections__item--cozy">
+              <a href="#" class="collections__card">
+                <img
+                  src="https://vaqybtnqyonvlwtskzmv.supabase.co/storage/v1/object/public/e-commerce-track-images/collections/cozy-comfort.jpg"
+                  alt="Woman in a beige felt hat and cream knit sweater, seen from behind"
+                />
+                <div class="collections__content">
+                  <h3>Cozy Comfort</h3>
+                  <p>Plush fabrics and soothing designs</p>
+                </div>
+              </a>
+            </li>
+            <li class="collections__item collections__item--urban">
+              <a href="#" class="collections__card">
+                <img
+                  src="https://vaqybtnqyonvlwtskzmv.supabase.co/storage/v1/object/public/e-commerce-track-images/collections/urban-oasis.jpg"
+                  alt="Woman in a teal top adjusting round sunglasses against a yellow wall"
+                />
+                <div class="collections__content">
+                  <h3>Urban Oasis</h3>
+                  <p>For the city dwellers</p>
+                </div>
+              </a>
+            </li>
+            <li class="collections__item collections__item--fresh">
+              <a href="#" class="collections__card">
+                <img
+                  src="https://vaqybtnqyonvlwtskzmv.supabase.co/storage/v1/object/public/e-commerce-track-images/collections/fresh-fusion.jpg"
+                  alt="Laughing man in a dark wool coat with one hand to his ear"
+                />
+                <div class="collections__content">
+                  <h3>Fresh Fusion</h3>
+                  <p>Contemporary styles and patterns</p>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </div>
     </main>
 
     <footer>
@@ -36,6 +75,5 @@
         >.
       </div>
     </footer>
-    <script src="js/index.js"></script>
   </body>
 </html>
